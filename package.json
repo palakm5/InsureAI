@@ -1,0 +1,17 @@
+{
+  "name": "insurai",
+  "version": "1.0.0",
+  "description": "InsurAI — AI-Powered Insurance Policy Intelligence Assistant",
+  "scripts": {
+    "dev": "npm --prefix client run dev",
+    "server": "python3 server/main.py",
+    "client": "npm --prefix client run dev",
+    "seed": "python -m server.utils.seeder",
+    "build:server": "python -m pip install -r server/requirements.txt && python -m compileall server/",
+    "build:client": "npm --prefix client run build",
+    "build": "npm run build:server && npm run build:client"
+  },
+  "keywords": ["insurance", "rag", "mongodb", "chromadb", "react", "fastapi", "tailwind"],
+  "author": "InsurAI Team",
+  "license": "MIT"
+}
